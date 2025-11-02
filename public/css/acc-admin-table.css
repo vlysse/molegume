@@ -1,0 +1,284 @@
+.table-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 800px;
+    margin-inline: auto;
+}
+.table-menu button {
+    width: 128px;
+    height: 55px;
+    border-radius: 12px;
+    font-family: Poppins;
+    border: none;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease-in-out;
+}
+.table-menu button .content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.table-menu button .content span {
+    margin-left: 2px;
+}
+.table-menu button{
+    background-color: var(--primary-clr);
+}
+
+.table-menu button:hover{
+    background-color: var(--sg-color);
+    cursor: pointer;
+}
+.content-table
+{
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 14px;
+    width: 876px;
+    margin: 0 auto;
+    margin-bottom: 200px;
+    border-radius: 5px 5px 0 0;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+.content-table thead tr {
+    background-color: var(--sg-color-darker);
+    color: white;
+    text-align: left;
+    font-weight: bold;
+    font-size: 16px;
+}
+.content-table th, .content-table td {
+    padding: 12px 15px;
+}
+.content-table th {
+    text-align: center;
+}
+.admin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.admin img.is-admin {
+    filter: var(--svg-primary-clr);
+}
+.content-table tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+.content-table tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+.content-table tbody tr:last-of-type {
+    border-bottom: 2px solid var(--primary-clr);
+}
+.content-table button {
+    height: 100%;
+    width: 100%;
+    border-radius: 55px;
+    font-family: Poppins;
+    border: none;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease-in-out;
+}
+.content-table button .content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content-table button .content span {
+    margin-left: 2px;
+}
+.content-table button.updt{
+    background-color: #296AEE;
+}
+.content-table button.del{
+    background-color: #FF0033;
+}
+.content-table button.updt:hover{
+    background-color: #5d91f8;
+}
+.content-table button.del:hover{
+    background-color: #bd092d;
+}
+
+.content-table button:hover{
+    cursor: pointer;
+}
+dialog.add {
+    position: fixed;
+    z-index: 1001;
+    border: none;
+    background-color: transparent;
+    >.add-container {
+        background-color: #fff;
+        padding: 25px 30px;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        border: none;
+        >.addHeader {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            > img:hover {
+                cursor: pointer;
+            }
+        }
+    }
+}
+dialog.update {
+    border: none;
+    background-color: transparent;
+}
+dialog.update::backdrop {
+    opacity: .6;
+}
+#admin-status-form {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 25px 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    font-family: Poppins;
+}
+
+#admin-status-form h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+#admin-status-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #444;
+}
+.select-container {
+    display: flex;
+    margin-block: 18px;
+    background-color: #1b3a79;
+    border-radius: 4px;
+}
+.select-container:focus-within{
+    .select-icon-container img {
+        transform: rotate(180deg);
+    }
+}
+.select-icon-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.select-icon-container img {
+    transition: all 0.3s ease-in-out;
+}
+#admin-status-form select {
+    width: 100%;
+    padding: 0 30px 0 15px;
+    border: none;
+    appearance: none;
+    color: white;
+    border-radius: 4px;
+    height: 46px;
+    font-size: 20px;
+    background-color: #296AEE;
+    transition: all 0.3s;
+    font-family: Poppins;
+}
+
+#admin-status-form select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+#admin-status-form button {
+    height: 25px;
+    width: 75px;
+    border-radius: 30px;
+    padding: 18px;
+    margin: 4px auto;
+    background-color: #0da200;;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#admin-status-form button:hover {
+    background-color: #39c52c;
+    scale: 1.02;
+}
+
+
+dialog.delete {
+    border: none;
+    background-color: transparent;
+    .delete-container {
+        background-color: #fff;
+        padding: 25px 30px;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        border: none;
+        .del-icon {
+            display: flex;
+            justify-content: center;
+            padding-left: 12px;
+            img {
+                filter: brightness(0) saturate(100%) invert(9%) sepia(86%) saturate(7214%) hue-rotate(344deg) brightness(111%) contrast(107%);
+            }
+        }
+        .message {
+            margin-block: 16px;
+            .prod-selected {
+                font-weight: bold;
+            }
+        }
+        .btn-group {
+            display: flex;
+            justify-content: space-around;
+            button {
+                width: 128px;
+                height: 55px;
+                border-radius: 12px;
+                border: none;
+                font-family: Poppins;
+                font-size: 18px;
+                color: white;
+                transition: all .25s ease-in-out;
+            }
+            .yes {
+                background-color: #0d6efd;
+            }
+            .yes:hover {
+                background-color: #4f92f5;
+                cursor: pointer;
+                scale: 1.04;
+            }
+            .no {
+                background-color: #fa0a21;
+            }
+            .no:hover {
+                background-color: #fa4152;
+                cursor: pointer;
+                scale: 1.04;
+            }
+
+        }
+    }
+}
+dialog.delete::backdrop {
+    opacity: .6;
+}

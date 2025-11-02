@@ -1,0 +1,74 @@
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    height: 500px;
+    padding: 84px;
+}
+.form-section{
+    margin-left: 34px;
+}
+.centered {
+    margin-top: 80px;
+    width: 250px;
+    margin-inline: auto;
+}
+.centered h1{
+    text-align: left;
+    color: #0CA200;
+}
+.centered p {
+    padding-bottom: 12px;
+}
+.grided {
+    margin-top: 80px ;
+}
+.grided textarea {
+    width: 550px;
+    height: 150px;
+    font-size: 14px;
+    border: 0.25px solid #acabab;
+    background-color: #F0EDEA;
+    font-family: Poppins;
+
+}
+.grided input[type="text"]{
+    background-color: #F0EDEA;
+    border: 0.25px solid #acabab;
+    font-family: Poppins;
+}
+.grided textarea:focus, .grided input[type="text"]:focus{
+    outline: none;
+}
+.double-input {
+    width: 584px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-block: 18px;
+}
+input[type="submit"]{
+    width: 267px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    background-color: #0CA200;
+    transition: 0.5s ease;
+    font-size: 16px;
+    font-family: Poppins;
+}
+input[type="submit"]:hover{
+    background-color: #11640b;
+    cursor: pointer;
+}
+.error {
+    margin-top: 4px;
+    font-size: 12px;
+    color: red;
+    transition: all 0.25s ease;
+}
+.hide {
+    opacity: 0;
+}
+.grided textarea, .grided input {
+    padding: 16px;
+}

@@ -1,0 +1,119 @@
+.tile {
+    width: 800px;
+    min-width: 750px;
+    min-height: 800px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 0 auto ;	
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+}
+
+.tile a {
+    text-decoration: none;
+    color: black;
+}
+#title, #caption {
+    text-align: center;
+}
+.tile-prod {
+    width: 370px;
+    height: 370px;
+    margin-top: 10px;
+
+    background-color: black;
+    transition: all 0.25s;
+}
+
+#prod1 {
+    background-image: url(/../images/backgrounds/prod1.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 100%;
+    background-size: cover;
+    
+}
+
+#prod2 {
+    background-image: url(/../images/backgrounds/prod2.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+#prod3 {
+    background-image: url(/../images/backgrounds/prod3.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+#prod4 {
+    background-image: url(/../images/backgrounds/prod4.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+.prodtypecont {
+    position: relative;
+    top: 30px;
+    left: 30px;
+    font-size: 22px;
+    width: 170px;
+    height: 70px;
+    background-color: #F7F5F3;
+    opacity: 0.85;
+    text-align: center;
+    transition: all 0.25s;
+}
+.tile-prod:hover {
+    scale: 1.05;
+}
+
+.tile-prod:hover .prodtypecont {
+    top: 60px;
+    font-weight: bolder;
+}
+
+.srv-cont {
+	height: 300px;
+	width: 100%;
+	margin: 0 auto;
+	border: 1px solid transparent;
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+	background-color: var(--sg-background);
+}
+.srv-tile {
+    width: 300px;
+    height: 200px;
+	text-align: center;
+	margin-bottom: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+
+}
+.middle {
+	margin-top: 10px;
+}
+.center-img {
+	margin: 0 auto;
+}
+.srv-tile img {
+	filter: brightness(0) saturate(100%) invert(56%) sepia(87%) saturate(5043%) hue-rotate(83deg) brightness(97%) contrast(104%);	
+}
+.srv-tile p {
+	font-size: 1rem;
+	margin: 0;
+	color: #0da200
+}
+
+.srv-cont a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #0da200;
+}

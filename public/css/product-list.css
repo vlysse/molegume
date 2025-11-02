@@ -1,0 +1,280 @@
+.route {
+    padding :30px 15px;
+    font-size: 16px;
+    > a {
+        text-decoration: none;
+        color: var(--primary-clr);
+    }
+    > span {
+        color: var(--sg-color-darker);
+    }
+}
+.row {
+    display: grid;
+    grid-template-columns: 300px minmax(auto,900px);
+    > aside {
+        width: 270px;
+        padding-inline:15px;
+        height: fit-content;
+        margin-bottom: 30px;
+        > h3 {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--primary-clr);
+            margin: 0;
+            margin-bottom: 25px;
+            padding: 10px 0px;
+            border-bottom: 2px solid var(--grey-line);
+            position: relative;
+        }
+        > h3::before {
+            position: absolute;
+            content: "";
+            width: 50px;
+            bottom: -2px;
+            height: 2px;
+            background-color: var(--primary-clr);
+        }
+        > ul {
+            list-style-type:none;
+            margin: 0;
+            padding: 0;
+            >li {
+                border-bottom: 1px solid var(--grey-line);
+                padding: 13px 0;
+                height: fit-content;
+                > a {
+                    font-size: 16px;
+                    text-decoration: none;
+                    color: var(--sg-color-darker);
+                    transition: .25s ease-in-out;
+                }
+                > .on-route, a:hover{
+                    color: var(--primary-clr);
+                }
+            }
+        }
+    }
+    > .prod-wrapper {
+        width: 870px;
+        padding: 0 15px;
+        > .filter {
+            margin: 15px 0px;
+            display: flex;
+            justify-content: space-between;
+            > .filter-view {
+                > button {
+                    height: 40px;
+                    width: 40px;
+                    border: none;
+                    margin-right: 3px;
+                    border-radius: 4px;
+                }
+                > button:hover {
+                    cursor:pointer;
+                }
+                > .selected {
+                    background-color: var(--primary-clr);
+                }
+                > .unselected {
+                    > img {
+                        filter: var(--svg-primary-clr);
+                    }
+                }
+            }
+            >.filter-sort {
+                > form {
+                    *:focus {
+                        outline:none;
+                    }
+                    background-color: var(--sg-background);
+                    border-radius: 3px;
+                    height: 40px;
+                    display: flex;
+                    justify-content: center;
+                    position: relative;
+                    > select {
+                        width: 180px;
+                        appearance: none;
+                        border: none;
+                        height: 100%;
+                        background-color:unset;
+                        vertical-align: middle;
+                        font-family: poppins;
+                        padding: 0 20px;
+                        border-radius:3px;
+                        transition: .5s ease-in-out;
+                    }
+                    > select:hover {
+                        cursor:pointer;
+                    }
+                    > select:focus {
+                        border: 1px solid var(--primary-clr);
+                    }
+                    > .select-icon {
+                        width: 50px;
+                        height: 100%;
+                        position: absolute;
+                        right:0;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        > img {
+                            filter:var(--svg-primary-clr);
+                            transition: .25s ease-in-out;
+                        }
+                    }
+                }
+                > form:focus-within {
+                    & .select-icon {
+                        > img {
+                            transform: rotate(180deg);
+                        }
+                    }
+                }
+            }
+        }
+        > .prod-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(155px,1fr));
+            justify-content: center;
+            > .prod-box {
+                padding: 0px 15px 30px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                > a {
+                    text-decoration: none;
+                    transition: 0.25s ease-in-out;
+                }
+                > a:hover {
+                    color: var(--sg-color-darker);
+                }
+                > .prod-type {
+                    font-size: 12px;
+                    color: var(--grey-line);
+                }
+                > .prod-name {
+                    font-size: 16px;
+                    color: var(--primary-clr);
+                }
+                > .info {
+                    >.price {
+                        margin: 0;
+                        font-size: 18px;
+                        font-weight: bold;
+                        color: var(--number);
+                        >.unit {
+                            margin: 0;
+                            font-size: 12px;
+                            display: inline;
+                            color: var(--grey-line);
+                        }
+                    }
+                }
+                >button {
+                    width: 130px;
+                    margin-top: 20px;
+                    padding: 10px 20px;
+                    border-radius: 30px;
+                    font-family: poppins;
+                    background-color: #fff;
+                    color: var(--primary-clr);
+                    border: 1px solid var(--sg-color-darker);
+                    transition: .25s ease-in-out;
+                }
+                >.add-to-cart:hover {
+                    cursor: pointer;
+                    background-color: var(--sg-color-darker);
+                    color: #fff;
+                }
+                > a {
+                    >button {
+                        width: 125px;
+                        margin-top: 20px;
+                        padding: 10px 20px;
+                        border-radius: 30px;
+                        font-family: poppins;
+                        background-color: #fff;
+                        color: var(--primary-clr);
+                        border: 1px solid var(--sg-color-darker);
+                        transition: .25s ease-in-out;
+                    }
+                    >#overview:hover {
+                        cursor: pointer;
+                        background-color: var(--sg-color-darker);
+                        color: #fff;
+                    }
+                }
+                >.navailable {
+                    cursor: not-allowed;
+                }
+
+            }
+        }
+        > .pagination {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-block: 20px;
+            >.pagination-links {
+                >ul {
+                    list-style-type: none;
+                    width: fit-content;
+                    padding: 0;
+                    > li {
+                        height: 35px;
+                        width: 35px;
+                        margin-right: 8px;
+                        border: 1px solid var(--grey-line);
+                        border-radius: 50%;
+                        display: inline-flex;
+                        justify-content: center;
+                        color: black;
+                        align-items: center;
+                        > a {
+                            text-decoration: none;
+                            color: unset;
+                            font-size: 14px;
+                            transition: .25s ease-in-out;
+                        }
+                        > a:hover {
+                            cursor: inherit;
+                        }
+                    }
+                    > li:hover {
+                        border:1px solid var(--primary-clr);
+                        background-color: var(--primary-clr);
+                        color: #fff0f0;
+                    }
+                    > .active {
+                        border:1px solid var(--primary-clr);
+                        background-color: var(--primary-clr);
+                        color: #fff0f0;
+                    }
+                    > .disabled:hover {
+                        cursor: not-allowed;
+                        border: 1px solid var(--grey-line);
+                        background-color: unset;
+                        color: black;
+                    }
+                }
+            }
+            >.pagination-results {
+                >.interval {
+                    color: var(--primary-clr);
+                    font-weight: bold;
+                }
+            }
+        }
+    }
+}
+
+#empty {
+    text-align: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
